@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — for Pari 🌸</title>
+<link rel="icon" href="assets/icons/heart.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="fx-layer"></div>
+
+  <nav class="site-nav">
+    <div class="nav-brand">for Pari 🌸</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="memories.html">Memories</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="letter.html">Letter</a>
+      <a href="forgive.html">Forgive Me</a>
+    </div>
+    <button class="music-toggle" id="music-toggle" title="Play music">🔈</button>
+  </nav>
+
+  <audio id="bg-music" loop preload="none">
+    <source src="assets/audio/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main class="page-main">
+    <span class="eyebrow" style="display:block; text-align:center;">a picture says it all</span>
+    <h1 class="section-title">Our Gallery</h1>
+    <p class="section-sub">tap any photo to see it bigger 🌸</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-item" data-caption="tiny Aditya, long before he knew he'd fall for you">
+        <img src="assets/photos/photo1.jpg" alt="Aditya's baby photo" loading="lazy">
+        <div class="gallery-caption">baby Aditya 👶</div>
+      </div>
+      <div class="gallery-item" data-caption="little Pari and her favorite red bicycle, 2008">
+        <img src="assets/photos/photo2.jpg" alt="Pari's childhood bike photo" loading="lazy">
+        <div class="gallery-caption">little Pari &amp; her bike 🚲</div>
+      </div>
+      <div class="gallery-item" data-caption="this smile could fix any bad day">
+        <img src="assets/photos/photo3.png" alt="Pari selfie in the mountains" loading="lazy">
+        <div class="gallery-caption">that smile 💗</div>
+      </div>
+      <div class="gallery-item" data-caption="by the river, hat and all">
+        <img src="assets/photos/photo4.jpg" alt="Pari selfie by the river" loading="lazy">
+        <div class="gallery-caption">river day 🌊</div>
+      </div>
+      <div class="gallery-item" data-caption="soft light, softer smile">
+        <img src="assets/photos/photo5.jpg" alt="Pari selfie" loading="lazy">
+        <div class="gallery-caption">golden hour 🌷</div>
+      </div>
+      <div class="gallery-item" data-caption="all dressed up, my favorite kind of photo">
+        <img src="assets/photos/photo6.jpg" alt="Pari selfie in a lehenga" loading="lazy">
+        <div class="gallery-caption">dressed up 💫</div>
+      </div>
+      <div class="gallery-item" data-caption="this one lives in my camera roll favorites">
+        <img src="assets/photos/photo7.jpg" alt="Pari selfie in a blue kurti" loading="lazy">
+        <div class="gallery-caption">favorite selfie 📸</div>
+      </div>
+      <div class="gallery-item" data-caption="that quiet little half-smile I love">
+        <img src="assets/photos/photo8.jpg" alt="Pari selfie in a beanie" loading="lazy">
+        <div class="gallery-caption">cozy day 🧶</div>
+      </div>
+      <div class="gallery-item" data-caption="flower behind the ear, sunshine everywhere">
+        <img src="assets/photos/photo9.jpg" alt="Pari selfie with a flower" loading="lazy">
+        <div class="gallery-caption">garden girl 🌼</div>
+      </div>
+      <div class="gallery-item" data-caption="us — my favorite picture on this whole site">
+        <img src="assets/photos/photo10.png" alt="Aditya and Pari together" loading="lazy">
+        <div class="gallery-caption">us 💑</div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:60px;">
+      <a href="forgive.html" class="btn-primary">One last question 🎀</a>
+    </div>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close">✕</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">made with 💗 for Pari</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

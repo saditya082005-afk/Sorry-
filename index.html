@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry, Pari 🌸</title>
+<meta name="description" content="A little apology, made with love, for Pari.">
+<link rel="icon" href="assets/icons/heart.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading screen -->
+  <div id="loading-screen">
+    <div class="loader-heart">💗</div>
+    <div class="loader-text">loading something for you...</div>
+    <div class="loader-bar"><div class="loader-bar-fill" id="loader-fill"></div></div>
+  </div>
+
+  <!-- Password gate -->
+  <div id="password-gate">
+    <div class="gate-card">
+      <div class="gate-icon">🔐💌</div>
+      <h1>Hi Princess</h1>
+      <p>This little corner of the internet is just for you.<br>Enter our special number to open it.</p>
+      <input type="password" id="password-input" placeholder="••••" inputmode="numeric" maxlength="10" autocomplete="off">
+      <button class="gate-btn" id="password-submit">Unlock ✨</button>
+      <div class="gate-error" id="gate-error"></div>
+    </div>
+  </div>
+
+  <!-- Floating fx layer -->
+  <div id="fx-layer"></div>
+
+  <!-- Nav -->
+  <nav class="site-nav">
+    <div class="nav-brand">for Pari 🌸</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="memories.html">Memories</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="letter.html">Letter</a>
+      <a href="forgive.html">Forgive Me</a>
+    </div>
+    <button class="music-toggle" id="music-toggle" title="Play music">🔈</button>
+  </nav>
+
+  <audio id="bg-music" loop preload="none">
+    <source src="assets/audio/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main class="page-main">
+    <section class="hero">
+      <div class="hero-badge">🌸💗🌸</div>
+      <h1>I'm sorry, Pari</h1>
+      <h2>My favorite person, my biggest "oops," my forever apology.</h2>
+      <p class="lead">
+        I made this little space to say the things I should've said better, in person.
+        Take your time walking through it — every page has a piece of my heart in it.
+      </p>
+      <div class="hero-actions">
+        <a href="letter.html" class="btn-primary">Read my letter 💌</a>
+        <a href="memories.html" class="btn-secondary">Relive our memories 🌷</a>
+      </div>
+    </section>
+
+    <section class="cards-grid">
+      <a class="glass-card nav-card" href="memories.html">
+        <span class="icon">🗓️</span>
+        <h3>Our Memories</h3>
+        <p>A little timeline of us — the moments I never want to forget.</p>
+      </a>
+      <a class="glass-card nav-card" href="gallery.html">
+        <span class="icon">🖼️</span>
+        <h3>Photo Gallery</h3>
+        <p>Us, you, and a baby photo I probably shouldn't have included.</p>
+      </a>
+      <a class="glass-card nav-card" href="letter.html">
+        <span class="icon">💌</span>
+        <h3>The Letter</h3>
+        <p>Open the envelope. Read it slowly. It's all true.</p>
+      </a>
+      <a class="glass-card nav-card" href="forgive.html">
+        <span class="icon">🎀</span>
+        <h3>Will You Forgive Me?</h3>
+        <p>The only question that matters right now.</p>
+      </a>
+    </section>
+
+    <section class="gifts-section">
+      <span class="eyebrow">a little something</span>
+      <h2 class="section-title" style="margin-bottom:0;">Tap a gift box 🎁</h2>
+      <p class="section-sub">small surprises, made just for you</p>
+      <div class="gift-row">
+        <div>
+          <div class="gift-box">🎁</div>
+          <div class="gift-message"></div>
+        </div>
+        <div>
+          <div class="gift-box">🎁</div>
+          <div class="gift-message"></div>
+        </div>
+        <div>
+          <div class="gift-box">🎁</div>
+          <div class="gift-message"></div>
+        </div>
+        <div>
+          <div class="gift-box">🎁</div>
+          <div class="gift-message"></div>
+        </div>
+        <div>
+          <div class="gift-box">🎁</div>
+          <div class="gift-message"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    made with 💗 for Pari — every pixel here means it
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
